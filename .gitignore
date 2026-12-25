@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# SQLite temporary files (keep database/*.db backed up separately)
+*.db-shm
+*.db-wal
+*.sqlite-journal
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
